@@ -25,8 +25,10 @@
 Tp13-cours2/
 ├── pom.xml
 ├── docs/images/
-│   ├── 01-wsdl-banquews.png
-│   └── 02-soap-banquews-crud.png
+│   ├── 01-wsdl-banquews-live.jpg
+│   ├── 02-wizdler-banquews-operations.jpg
+│   ├── 03-wizdler-createcompte-response.png
+│   └── 04-h2-console-compte-live.png
 └── src/
     ├── main/
     │   ├── java/com/example/demo/
@@ -44,13 +46,19 @@ Tp13-cours2/
 
 ---
 
-## 📸 WSDL & Tests SOAP
+## 📸 WSDL & Tests en Direct (Wizdler + H2 Console)
 
 ### 1. Contrat WSDL généré (`http://localhost:8082/services/ws?wsdl`)
-![WSDL BanqueWS](docs/images/01-wsdl-banquews.png)
+![WSDL BanqueWS Live](docs/images/01-wsdl-banquews-live.jpg)
 
-### 2. Exécution des opérations CRUD SOAP (`createCompte`)
-![SOAP CRUD](docs/images/02-soap-banquews-crud.png)
+### 2. Opérations détectées dans Wizdler (`BanqueWS`)
+![Wizdler BanqueWS Opérations](docs/images/02-wizdler-banquews-operations.jpg)
+
+### 3. Appel `createCompte` et Réponse SOAP
+![Wizdler createCompteResponse](docs/images/03-wizdler-createcompte-response.png)
+
+### 4. Vérification en Base H2 (`SELECT * FROM COMPTE`)
+![H2 Console COMPTE](docs/images/04-h2-console-compte-live.png)
 
 ---
 
